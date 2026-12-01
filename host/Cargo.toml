@@ -1,6 +1,6 @@
 [package]
 name = "versemend"
-version = "1.0.0"
+version = "0.1.0"
 edition = "2021"
 description = "Versemend production host: Bevy shell + mlua (vendored Lua 5.5.1) running the engine-independent Lua game."
 license = "Apache-2.0"
